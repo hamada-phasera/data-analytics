@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#0f172a"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.12" cy="0.0" r="0.9">
+<stop offset="0" stop-color="#f472b622"/><stop offset="1" stop-color="#f472b600"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="675" fill="url(#glow)"/>
+<rect x="0" y="0" width="6" height="675" fill="#f472b6"/>
+<text x="60" y="70" font-size="40" font-weight="700" fill="#f8fafc"
+ font-family="-apple-system,Hiragino Sans,sans-serif">data-analytics</text>
+<rect x="907" y="44" rx="14" ry="14" width="233" height="30"
+ fill="#f472b622" stroke="#f472b6"/>
+<text x="1024" y="64" text-anchor="middle" font-size="13"
+ fill="#f472b6" font-family="ui-monospace,monospace">Next.js 16 · Gemini</text>
+<text x="60" y="108" font-size="17" fill="#94a3b8"
+ font-family="-apple-system,Hiragino Sans,sans-serif">CSV取込 → テーブル/可視化 → AI分析レポート (ブラウザ内完結)</text>
+<rect x="60" y="150" rx="13" ry="13" width="108" height="26" fill="#f472b61a" stroke="#f472b655"/><text x="114" y="168" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="ui-monospace,Menlo,monospace">Next.js 16</text>
+<rect x="178" y="150" rx="13" ry="13" width="90" height="26" fill="#f472b61a" stroke="#f472b655"/><text x="223" y="168" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="ui-monospace,Menlo,monospace">React 19</text>
+<rect x="278" y="150" rx="13" ry="13" width="108" height="26" fill="#f472b61a" stroke="#f472b655"/><text x="332" y="168" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="ui-monospace,Menlo,monospace">TypeScript</text>
+<rect x="396" y="150" rx="13" ry="13" width="172" height="26" fill="#f472b61a" stroke="#f472b655"/><text x="482" y="168" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="ui-monospace,Menlo,monospace">Dexie / IndexedDB</text>
+<rect x="578" y="150" rx="13" ry="13" width="80" height="26" fill="#f472b61a" stroke="#f472b655"/><text x="618" y="168" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="ui-monospace,Menlo,monospace">Zustand</text>
+<rect x="668" y="150" rx="13" ry="13" width="53" height="26" fill="#f472b61a" stroke="#f472b655"/><text x="695" y="168" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="ui-monospace,Menlo,monospace">Nivo</text>
+<rect x="731" y="150" rx="13" ry="13" width="145" height="26" fill="#f472b61a" stroke="#f472b655"/><text x="804" y="168" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="ui-monospace,Menlo,monospace">TanStack Table</text>
+<rect x="886" y="150" rx="13" ry="13" width="163" height="26" fill="#f472b61a" stroke="#f472b655"/><text x="968" y="168" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="ui-monospace,Menlo,monospace">PapaParse / XLSX</text>
+<rect x="60" y="190" rx="13" ry="13" width="172" height="26" fill="#f472b61a" stroke="#f472b655"/><text x="146" y="208" text-anchor="middle" font-size="13" fill="#cbd5e1" font-family="ui-monospace,Menlo,monospace">Google Gemini 2.0</text>
+<text x="60" y="234" font-size="13" fill="#f472b6" letter-spacing="2"
+ font-family="ui-monospace,monospace">ARCHITECTURE / FLOW</text>
+<rect x="60" y="244" rx="10" ry="10" width="1080" height="46" fill="#11182799" stroke="#f472b666"/><circle cx="92" cy="267" r="11" fill="#f472b633" stroke="#f472b6"/><text x="92" y="271" text-anchor="middle" font-size="12" fill="#f472b6" font-family="ui-monospace,monospace">1</text><text x="118" y="272" font-size="15" fill="#e2e8f0" font-family="-apple-system,Hiragino Sans,sans-serif">import — FileUploader → parseCSV/Excel (数値80%+→number)</text>
+<line x1="84" y1="290" x2="84" y2="330" stroke="#f472b699" stroke-width="2"/><polygon points="84,330 80,324 88,324" fill="#f472b699"/>
+<rect x="60" y="330" rx="10" ry="10" width="1080" height="46" fill="#11182799" stroke="#f472b666"/><circle cx="92" cy="353" r="11" fill="#f472b633" stroke="#f472b6"/><text x="92" y="357" text-anchor="middle" font-size="12" fill="#f472b6" font-family="ui-monospace,monospace">2</text><text x="118" y="358" font-size="15" fill="#e2e8f0" font-family="-apple-system,Hiragino Sans,sans-serif">db.datasets.put → dataStore 同期 (Dexie/IndexedDB)</text>
+<line x1="84" y1="376" x2="84" y2="416" stroke="#f472b699" stroke-width="2"/><polygon points="84,416 80,410 88,410" fill="#f472b699"/>
+<rect x="60" y="416" rx="10" ry="10" width="1080" height="46" fill="#11182799" stroke="#f472b666"/><circle cx="92" cy="440" r="11" fill="#f472b633" stroke="#f472b6"/><text x="92" y="444" text-anchor="middle" font-size="12" fill="#f472b6" font-family="ui-monospace,monospace">3</text><text x="118" y="444" font-size="15" fill="#e2e8f0" font-family="-apple-system,Hiragino Sans,sans-serif">dashboard — 初回取込で KPI + 5種チャート自動生成</text>
+<line x1="84" y1="462" x2="84" y2="503" stroke="#f472b699" stroke-width="2"/><polygon points="84,503 80,497 88,497" fill="#f472b699"/>
+<rect x="60" y="503" rx="10" ry="10" width="1080" height="46" fill="#11182799" stroke="#f472b666"/><circle cx="92" cy="526" r="11" fill="#f472b633" stroke="#f472b6"/><text x="92" y="530" text-anchor="middle" font-size="12" fill="#f472b6" font-family="ui-monospace,monospace">4</text><text x="118" y="531" font-size="15" fill="#e2e8f0" font-family="-apple-system,Hiragino Sans,sans-serif">analysis — 種別+軸選択 → useMemo変換 → Nivo + 統計量</text>
+<line x1="84" y1="549" x2="84" y2="589" stroke="#f472b699" stroke-width="2"/><polygon points="84,589 80,583 88,583" fill="#f472b699"/>
+<rect x="60" y="589" rx="10" ry="10" width="1080" height="46" fill="#11182799" stroke="#f472b666"/><circle cx="92" cy="612" r="11" fill="#f472b633" stroke="#f472b6"/><text x="92" y="616" text-anchor="middle" font-size="12" fill="#f472b6" font-family="ui-monospace,monospace">5</text><text x="118" y="617" font-size="15" fill="#e2e8f0" font-family="-apple-system,Hiragino Sans,sans-serif">AI — /api/ai/query (Gemini + context) → JSON → queries保存</text>
+</svg>
